@@ -1,4 +1,5 @@
 # Welcome to the rent-a-car wiki!
+Car Rental Service carries the capability for renting cars, track their booking histories and monitor availability for next bookings.
 
 ## Actors/ User Types
         1. Super User/ Service owner / Admin: Service Support having multiple admin users
