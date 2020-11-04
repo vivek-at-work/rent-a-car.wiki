@@ -1,7 +1,7 @@
 # Admin Actions
 
 Once We have our service up you can find swagger UI at http://<service_ip>:<port>/api/schema/swagger-ui/ 
-## NOTE: We can not create admin user via REST API and you have to create admin user as mentioned at Setup Page
+### NOTE: We can not create admin user via REST API and you have to create admin user as mentioned at Setup Page
 
 ## Create A Car
             1. Admin user is allowed for creating a new car.
