@@ -40,12 +40,12 @@
 
 
 ## Adding an admin user:
-(car_rental) vivek@vivek-VirtualBox:~/work/car_rental/car_rental_service$ python manage.py createsuperuser
-Contact number: 9657946755
-Name: Vivek Srivastava
-Date of birth: 14-07-1989
-Error: “14-07-1989” value has an invalid date format. It must be in YYYY-MM-DD format.
-Date of birth: 1989-07-14
-Password: 
-Password (again): 
-
+python manage.py createsuperuser  
+Contact number: 9657946755  
+Name: Vivek Srivastava  
+Date of birth: 14-07-1989  
+Error: “14-07-1989” value has an invalid date format. It must be in YYYY-MM-DD format.  
+Date of birth: 1989-07-14   
+Password:   
+Password (again):     
+Superuser created successfully.    
