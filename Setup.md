@@ -9,11 +9,11 @@
 
 `python manage.py migrate`  
 Operations to perform:  
-  Apply all migrations: admin, auth, authtoken, bookings, catalogue, contenttypes, customers, sessions  
+  Apply all migrations: admin, auth, authtoken, bookings, catalogue, contenttypes, customers, sessions    
 Running migrations:`  
-  Applying customers.0001_initial... OK  
-  Applying contenttypes.0001_initial... OK  
-  Applying admin.0001_initial... OK  
+  Applying customers.0001_initial... OK    
+  Applying contenttypes.0001_initial... OK    
+  Applying admin.0001_initial... OK    
   Applying admin.0002_logentry_remove_auto_add... OK  
   Applying admin.0003_logentry_add_action_flag_choices... OK  
   Applying contenttypes.0002_remove_content_type_name... OK  
