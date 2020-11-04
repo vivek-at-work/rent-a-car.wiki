@@ -1,8 +1,10 @@
 # Welcome to the rent-a-car wiki!
 
 ## Actors/ User Types
-        1. Super User/ Service owner / Admin: Service Support having multiple admin users in the system as permission are role-based. 
-        2. Customer: Customer is our end user who has to signup first to our service to perform a car booking.
+        1. Super User/ Service owner / Admin: Service Support having multiple admin users
+           in the system as permission are role-based. 
+        2. Customer: Customer is our end user who has to signup first to our service 
+           to perform a car booking.
 
  ## Capabilities of an Admin
         1. Can Add cars to the System.
